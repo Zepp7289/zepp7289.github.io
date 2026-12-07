@@ -6,8 +6,15 @@
     <description>Recent content in Posts on Zepp7289</description>
     <generator>Hugo</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 04 Dec 2026 10:14:34 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:02:00 +0800</lastBuildDate>
     <atom:link href="https://zepp7289.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>给VoidTrace添加FastLZ压缩</title>
+      <link>https://zepp7289.github.io/posts/voidtrace-add-fastlz/</link>
+      <pubDate>Mon, 07 Dec 2026 10:02:00 +0800</pubDate>
+      <guid>https://zepp7289.github.io/posts/voidtrace-add-fastlz/</guid>
+      <description>探索如何在KPM模块集成三方库</description>
+    </item>
     <item>
       <title>使用iptables无痕抓包《Pokémon TCG Pocket》</title>
       <link>https://zepp7289.github.io/posts/voidtrace-pokemon/</link>
