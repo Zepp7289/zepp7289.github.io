@@ -2,38 +2,38 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Posts on Zepp7289</title>
-    <link>https://zepp7289.github.io/posts/</link>
+    <link>https://zepp7289.dev/posts/</link>
     <description>Recent content in Posts on Zepp7289</description>
     <generator>Hugo</generator>
     <language>zh-cn</language>
     <lastBuildDate>Mon, 07 Dec 2026 10:02:00 +0800</lastBuildDate>
-    <atom:link href="https://zepp7289.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://zepp7289.dev/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>给VoidTrace添加FastLZ压缩</title>
-      <link>https://zepp7289.github.io/posts/voidtrace-add-fastlz/</link>
+      <link>https://zepp7289.dev/posts/voidtrace-add-fastlz/</link>
       <pubDate>Mon, 07 Dec 2026 10:02:00 +0800</pubDate>
-      <guid>https://zepp7289.github.io/posts/voidtrace-add-fastlz/</guid>
+      <guid>https://zepp7289.dev/posts/voidtrace-add-fastlz/</guid>
       <description>探索如何在KPM模块集成三方库</description>
     </item>
     <item>
       <title>使用iptables无痕抓包《Pokémon TCG Pocket》</title>
-      <link>https://zepp7289.github.io/posts/voidtrace-pokemon/</link>
+      <link>https://zepp7289.dev/posts/voidtrace-pokemon/</link>
       <pubDate>Fri, 04 Dec 2026 10:14:34 +0800</pubDate>
-      <guid>https://zepp7289.github.io/posts/voidtrace-pokemon/</guid>
+      <guid>https://zepp7289.dev/posts/voidtrace-pokemon/</guid>
       <description>VoidTrace搭配iptables在无侵入场景进行抓包</description>
     </item>
     <item>
       <title>《蓝色星原旅谣》热更新DLL加密算法分析</title>
-      <link>https://zepp7289.github.io/posts/voidtrace-promilia/</link>
+      <link>https://zepp7289.dev/posts/voidtrace-promilia/</link>
       <pubDate>Thu, 26 Nov 2026 10:04:34 +0800</pubDate>
-      <guid>https://zepp7289.github.io/posts/voidtrace-promilia/</guid>
+      <guid>https://zepp7289.dev/posts/voidtrace-promilia/</guid>
       <description>VoidTrace搭配AI协助定位到算法</description>
     </item>
     <item>
       <title>VoidTrace在内核进行无痕Trace</title>
-      <link>https://zepp7289.github.io/posts/introduce-voidtrace/</link>
+      <link>https://zepp7289.dev/posts/introduce-voidtrace/</link>
       <pubDate>Tue, 17 Nov 2026 09:16:51 +0800</pubDate>
-      <guid>https://zepp7289.github.io/posts/introduce-voidtrace/</guid>
+      <guid>https://zepp7289.dev/posts/introduce-voidtrace/</guid>
       <description>基于KernelPatch开发的内核无痕trace用户空间线程模块</description>
     </item>
   </channel>
