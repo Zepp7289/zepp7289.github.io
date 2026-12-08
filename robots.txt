@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://zepp7289.github.io/sitemap.xml
+Sitemap: https://zepp7289.dev/sitemap.xml
